@@ -1,0 +1,6 @@
+{
+  "name": "Neon Downpour",
+  "description": "Open-world 3D browser racing game set in a rain-drenched neon metropolis at night with procedural cars, three distinct districts, arcade drift physics, and synthesized audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
